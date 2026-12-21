@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f1eb">
+  <meta name="description" content="A wedding invitation celebrating the beginning of our forever.">
+  <title>Our Wedding | A Celebration of Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="Open the wedding invitation">
+    <div class="intro-glow"></div>
+    <p class="intro-kicker">A LITTLE INVITATION</p>
+    <div class="envelope-wrap">
+      <button class="envelope" id="openInvite" aria-label="Open invitation">
+        <span class="envelope-back"></span>
+        <span class="letter">
+          <span class="letter-monogram">A <i>&</i> M</span>
+          <span class="letter-small">YOU ARE INVITED</span>
+        </span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+        <span class="wax-seal">A<span>&</span>M</span>
+      </button>
+    </div>
+    <h1 class="intro-title">Together with our families</h1>
+    <p class="intro-sub">We invite you to celebrate our special day</p>
+    <button class="open-text" id="openText">OPEN INVITATION <span>↗</span></button>
+    <p class="intro-foot">TAP THE ENVELOPE TO BEGIN</p>
+  </div>
+
+  <main id="invitation" class="page" aria-hidden="true">
+    <header class="hero">
+      <nav class="topbar">
+        <a class="brand" href="#home">A <span>&</span> M</a>
+        <a class="nav-link" href="#details">THE CELEBRATION</a>
+      </nav>
+      <div class="hero-content" id="home">
+        <p class="eyebrow reveal">WITH JOY IN OUR HEARTS</p>
+        <h1 class="names reveal"><span>Alex</span><em>&</em><span>Maya</span></h1>
+        <p class="hero-line reveal">invite you to witness the beginning of their forever</p>
+        <div class="hero-date reveal"><span></span><b>18 · APRIL · 2027</b><span></span></div>
+        <a class="outline-button reveal" href="#details">DISCOVER OUR DAY <span>↓</span></a>
+      </div>
+      <div class="hero-bottom"><span>EST. IN LOVE</span><span>KERALA, INDIA</span></div>
+    </header>
+
+    <section class="intro-note section-pad reveal">
+      <p class="eyebrow">A NOTE FROM US</p>
+      <h2>Two hearts.<br><i>One beautiful beginning.</i></h2>
+      <p class="body-copy">With the blessings of our families and the love of those closest to us, we are beginning a new chapter. It would mean the world to have you with us as we celebrate.</p>
+      <div class="ornament">✦</div>
+    </section>
+
+    <section class="details-section section-pad" id="details">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SAVE THE DATE</p>
+        <h2>The Wedding Day</h2>
+        <p class="muted">A day made more beautiful with you.</p>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card reveal">
+          <span class="detail-icon">✧</span><p class="eyebrow">THE CEREMONY</p>
+          <h3>Wedding Ceremony</h3>
+          <p>Sunday, 18 April 2027</p><p>10:30 AM onwards</p>
+          <span class="thin-rule"></span><p class="venue">St. Mary's Church<br>Sample Town, Kerala</p>
+        </article>
+        <article class="detail-card reveal">
+          <span class="detail-icon">❀</span><p class="eyebrow">THE CELEBRATION</p>
+          <h3>Wedding Reception</h3>
+          <p>Sunday, 18 April 2027</p><p>12:30 PM onwards</p>
+          <span class="thin-rule"></span><p class="venue">The Garden Convention Centre<br>Sample Town, Kerala</p>
+        </article>
+      </div>
+      <div class="countdown reveal">
+        <p class="eyebrow">COUNTING DOWN TO FOREVER</p>
+        <div class="count-grid">
+          <div><b id="days">000</b><span>DAYS</span></div>
+          <div><b id="hours">00</b><span>HOURS</span></div>
+          <div><b id="minutes">00</b><span>MINUTES</span></div>
+          <div><b id="seconds">00</b><span>SECONDS</span></div>
+        </div>
+      </div>
+      <a class="solid-button" id="mapLink" href="https://www.google.com/maps/search/?api=1&query=St+Marys+Church+Kerala" target="_blank" rel="noopener">VIEW LOCATION ON MAP <span>↗</span></a>
+    </section>
+
+    <section class="gallery-section section-pad">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MOMENTS WE TREASURE</p><h2>Our Little Gallery</h2>
+        <p class="muted">A few frames from our story.</p>
+      </div>
+      <div class="gallery">
+        <button class="gallery-item tall reveal" data-full="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1600&q=85" aria-label="View photograph 1"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=80" alt="Romantic couple portrait"></button>
+        <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85" aria-label="View photograph 2"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Wedding celebration details"></button>
+        <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1600&q=85" aria-label="View photograph 3"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=80" alt="Wedding flowers and details"></button>
+        <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=85" aria-label="View photograph 4"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80" alt="Wedding couple celebrating"></button>
+      </div>
+      <p class="gallery-hint">TAP A PHOTO TO VIEW</p>
+    </section>
+
+    <section class="rsvp-section section-pad" id="rsvp">
+      <div class="rsvp-inner reveal">
+        <p class="eyebrow">KINDLY RESPOND</p>
+        <h2>Will you join us?</h2>
+        <p class="body-copy">Your presence is the most precious gift. Please let us know if you can make it.</p>
+        <form id="rsvpForm">
+          <label>Your name<input name="name" type="text" placeholder="Enter your name" required></label>
+          <label>Your email or phone<input name="contact" type="text" placeholder="How can we reach you?" required></label>
+          <label>Will you be attending?
+            <select name="attendance" required><option value="">Please select</option><option>Joyfully accepts</option><option>Regretfully declines</option></select>
+          </label>
+          <label>Number of guests
+            <select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select>
+          </label>
+          <label class="full">A little message (optional)<textarea name="message" rows="3" placeholder="Send your wishes..."></textarea></label>
+          <button class="solid-button full" type="submit">SEND RSVP <span>↗</span></button>
+        </form>
+        <p class="form-note" id="formNote">Submitting opens your email app with your RSVP details. See setup notes to connect a hosted form.</p>
+      </div>
+    </section>
+
+    <section class="share-section section-pad">
+      <p class="eyebrow reveal">CELEBRATE WITH US</p>
+      <h2 class="reveal">Share the love.</h2>
+      <p class="body-copy reveal">We can't wait to celebrate this beautiful day with you.</p>
+      <a class="whatsapp-button reveal" id="whatsappShare" href="#" target="_blank" rel="noopener"><span>☏</span> SHARE INVITATION ON WHATSAPP</a>
+      <div class="closing-monogram reveal">A <i>&</i> M</div>
+      <p class="closing-line reveal">WITH LOVE, ALEX & MAYA</p>
+    </section>
+    <footer><span>MADE WITH LOVE</span><span>18 · 04 · 2027</span></footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="closeLightbox" aria-label="Close photo">×</button>
+    <img id="lightboxImage" src="" alt="Gallery photograph enlarged">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
