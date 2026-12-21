@@ -1,9 +1,9 @@
 // ===================== PERSONALISE YOUR INVITATION =====================
 const CONFIG = {
-  coupleNames: "FAXON & UNNIMAYA",
+  coupleNames: "UNNIMAYA & FAXON",
   engagementDate: "2026-12-28T11:45:00+03:00",
-  // Replace with your real venue and Google Maps search/location URL.
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=St+Marys+Church+Kerala",
+  https://share.google/aWgtozJbhfGubvjbU
+  mapUrl: https://share.google/aWgtozJbhfGubvjbU,
   // Add your email address here. RSVP opens the visitor's email app.
   rsvpEmail: "manusutheesh867@gmail.com",
   shareText: "You're warmly invited to celebrate the wedding of Alex & Maya on 18 April 2027. We would love to celebrate with you!"
