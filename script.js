@@ -3,7 +3,6 @@ const CONFIG = {
   coupleNames: "UNNIMAYA & FAXON",
   engagementDate: "2026-12-28T11:45:00+03:00",
     mapUrl: "https://share.google/AwgtozJbhfGubvjbU",
-  // Add your email address here. RSVP opens the visitor's email app.
   rsvpEmail: "manusutheesh867@gmail.com",
   shareText: "You're warmly invited to celebrate the wedding of Alex & Maya on 18 April 2027. We would love to celebrate with you!"
 };
