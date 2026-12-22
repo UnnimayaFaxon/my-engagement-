@@ -265,6 +265,49 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   console.log("Wedding invitation website initialised successfully.");
+// ===== WEDDING BACKGROUND MUSIC =====
 
+const weddingMusic = document.getElementById("weddingMusic");
+const musicToggle = document.getElementById("musicToggle");
+
+async function startWeddingMusic() {
+  if (!weddingMusic) return;
+
+  try {
+    weddingMusic.volume = 0.35;
+    await weddingMusic.play();
+
+    if (musicToggle) {
+      musicToggle.classList.add("playing");
+      musicToggle.textContent = "♫";
+      musicToggle.setAttribute("aria-label", "Pause music");
+    }
+  } catch (error) {
+    console.log("Music could not start:", error);
+  }
+}
+
+if (envelope) {
+  envelope.addEventListener("click", startWeddingMusic, { once: true });
+}
+
+if (openText) {
+  openText.addEventListener("click", startWeddingMusic, { once: true });
+}
+
+if (musicToggle && weddingMusic) {
+  musicToggle.addEventListener("click", async () => {
+
+    if (weddingMusic.paused) {
+      await startWeddingMusic();
+    } else {
+      weddingMusic.pause();
+      musicToggle.classList.remove("playing");
+      musicToggle.textContent = "♪";
+      musicToggle.setAttribute("aria-label", "Play music");
+    }
+
+  });
+}
 });
 
