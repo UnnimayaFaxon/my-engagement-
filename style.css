@@ -200,3 +200,30 @@
     gap: 9px;
   }
 }
+/* WEDDING MUSIC BUTTON */
+
+#musicToggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #b18a69;
+  border-radius: 50%;
+  background: #f7f1eb;
+  color: #745b49;
+  font-size: 21px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px #0002;
+}
+
+#musicToggle.playing {
+  animation: musicPulse 2s infinite;
+}
+
+@keyframes musicPulse {
+  50% {
+    box-shadow: 0 0 0 7px #b18a6925;
+  }
+}
