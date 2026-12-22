@@ -10,12 +10,55 @@ const CONFIG = {
 };
 
 
+// ===================== INITIALISE WEBSITE =====================
+
+document.addEventListener("DOMContentLoaded", () => {
+
   const intro = document.getElementById("intro");
   const invitation = document.getElementById("invitation");
   const envelope = document.getElementById("openInvite");
   const openText = document.getElementById("openText");
 
   let opened = false;
+
+
+  // ===================== BACKGROUND MUSIC =====================
+
+  const weddingMusic = document.getElementById("weddingMusic");
+  const musicToggle = document.getElementById("musicToggle");
+
+  async function startWeddingMusic() {
+    if (!weddingMusic) return;
+
+    try {
+      weddingMusic.volume = 0.35;
+      await weddingMusic.play();
+
+      if (musicToggle) {
+        musicToggle.classList.add("playing");
+        musicToggle.textContent = "♫";
+        musicToggle.setAttribute("aria-label", "Pause music");
+      }
+
+    } catch (error) {
+      console.log("Music could not start:", error);
+    }
+  }
+
+  if (musicToggle && weddingMusic) {
+    musicToggle.addEventListener("click", async () => {
+
+      if (weddingMusic.paused) {
+        await startWeddingMusic();
+      } else {
+        weddingMusic.pause();
+        musicToggle.classList.remove("playing");
+        musicToggle.textContent = "♪";
+        musicToggle.setAttribute("aria-label", "Play music");
+      }
+
+    });
+  }
 
 
   // ===================== SCROLL REVEAL =====================
@@ -55,6 +98,9 @@ const CONFIG = {
     }
 
     opened = true;
+
+    // Start music after the visitor clicks
+    startWeddingMusic();
 
     envelope.classList.add("open");
 
@@ -118,7 +164,6 @@ const CONFIG = {
   }
 
   updateCountdown();
-
   setInterval(updateCountdown, 1000);
 
 
@@ -146,7 +191,7 @@ const CONFIG = {
       const data = new FormData(event.currentTarget);
 
       const body = [
-        "Wedding RSVP",
+        "Engagement RSVP",
         `Name: ${data.get("name") || ""}`,
         `Contact: ${data.get("contact") || ""}`,
         `Attendance: ${data.get("attendance") || ""}`,
@@ -156,8 +201,7 @@ const CONFIG = {
 
       const email = CONFIG.rsvpEmail;
 
-      if (!email || email === "your-email@example.com") {
-
+      if (!email) {
         const note = document.getElementById("formNote");
 
         if (note) {
@@ -168,7 +212,7 @@ const CONFIG = {
       }
 
       window.location.href =
-        `mailto:${email}?subject=${encodeURIComponent("Wedding RSVP")}&body=${encodeURIComponent(body)}`;
+        `mailto:${email}?subject=${encodeURIComponent("Engagement RSVP")}&body=${encodeURIComponent(body)}`;
 
     });
 
@@ -182,14 +226,12 @@ const CONFIG = {
   if (whatsappShare) {
 
     const shareUrl = window.location.href;
-
     const shareMessage = `${CONFIG.shareText}\n${shareUrl}`;
 
     whatsappShare.href =
       `https://wa.me/?text=${encodeURIComponent(shareMessage)}`;
 
     whatsappShare.target = "_blank";
-
     whatsappShare.rel = "noopener noreferrer";
   }
 
@@ -197,9 +239,7 @@ const CONFIG = {
   // ===================== GALLERY LIGHTBOX =====================
 
   const lightbox = document.getElementById("lightbox");
-
   const lightboxImage = document.getElementById("lightboxImage");
-
   const closeLightboxButton = document.getElementById("closeLightbox");
 
 
@@ -208,7 +248,6 @@ const CONFIG = {
     if (!lightbox) return;
 
     lightbox.classList.remove("show");
-
     lightbox.setAttribute("aria-hidden", "true");
 
     if (lightboxImage) {
@@ -224,10 +263,10 @@ const CONFIG = {
 
       item.addEventListener("click", () => {
 
-        lightboxImage.src = item.dataset.full || item.querySelector("img")?.src || "";
+        lightboxImage.src =
+          item.dataset.full || item.querySelector("img")?.src || "";
 
         lightbox.classList.add("show");
-
         lightbox.setAttribute("aria-hidden", "false");
 
       });
@@ -261,49 +300,5 @@ const CONFIG = {
 
 
   console.log("Wedding invitation website initialised successfully.");
-// ===== WEDDING BACKGROUND MUSIC =====
 
-const weddingMusic = document.getElementById("weddingMusic");
-const musicToggle = document.getElementById("musicToggle");
-
-async function startWeddingMusic() {
-  if (!weddingMusic) return;
-
-  try {
-    weddingMusic.volume = 0.35;
-    await weddingMusic.play();
-
-    if (musicToggle) {
-      musicToggle.classList.add("playing");
-      musicToggle.textContent = "♫";
-      musicToggle.setAttribute("aria-label", "Pause music");
-    }
-  } catch (error) {
-    console.log("Music could not start:", error);
-  }
-}
-
-if (envelope) {
-  envelope.addEventListener("click", startWeddingMusic, { once: true });
-}
-
-if (openText) {
-  openText.addEventListener("click", startWeddingMusic, { once: true });
-}
-
-if (musicToggle && weddingMusic) {
-  musicToggle.addEventListener("click", async () => {
-
-    if (weddingMusic.paused) {
-      await startWeddingMusic();
-    } else {
-      weddingMusic.pause();
-      musicToggle.classList.remove("playing");
-      musicToggle.textContent = "♪";
-      musicToggle.setAttribute("aria-label", "Play music");
-    }
-
-  });
-}
 });
-
