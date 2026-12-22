@@ -4,7 +4,7 @@
 const CONFIG = {
   coupleNames: "UNNIMAYA & FAXON",
   engagementDate: "2026-12-28T11:45:00+03:00",
-  mapUrl: "https://share.google/AwgtozJbhfGubvjbU",
+  mapUrl: https://maps.app.goo.gl/zTwB6Qj2vxMS61em6
   rsvpEmail: "manusutheesh867@gmail.com",
   shareText: "You're warmly invited to celebrate the wedding of UNNIMAYA & FAXON. We would love to celebrate with you!"
 };
